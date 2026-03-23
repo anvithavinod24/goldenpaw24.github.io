@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>about · ~/blog</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --phosphor: #33ff33;
+    --phosphor-dim: #1a9c1a;
+    --phosphor-glow: rgba(51, 255, 51, 0.15);
+    --phosphor-bright: #80ff80;
+    --bg: #0a0a0a;
+    --bg-raised: #111111;
+    --border: #1a2e1a;
+    --text-dim: #448844;
+    --amber: #ffaa00;
+    --amber-dim: #996600;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scrollbar-width: thin; scrollbar-color: var(--phosphor-dim) var(--bg); }
+  body {
+    background: var(--bg);
+    color: var(--phosphor);
+    font-family: 'IBM Plex Mono', 'Courier New', monospace;
+    font-size: 15px;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0,0,0,0.08) 2px, rgba(0,0,0,0.08) 4px);
+    pointer-events: none;
+    z-index: 9999;
+  }
+  body::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(ellipse at center, transparent 60%, rgba(0,0,0,0.5) 100%);
+    pointer-events: none;
+    z-index: 9998;
+  }
+  .shell { max-width: 760px; margin: 0 auto; padding: 2rem 1.5rem 6rem; animation: powerOn 0.8s ease-out; }
+  @keyframes powerOn {
+    0% { opacity: 0; filter: brightness(3); }
+    5% { opacity: 1; filter: brightness(1.5); }
+    10% { opacity: 0.8; filter: brightness(1); }
+    15% { opacity: 1; filter: brightness(1.2); }
+    100% { opacity: 1; filter: brightness(1); }
+  }
+  .header { border-bottom: 1px solid var(--border); padding-bottom: 1rem; margin-bottom: 2rem; }
+  .site-title { font-family: 'Special Elite', monospace; font-size: 1.4rem; color: var(--phosphor-bright); text-shadow: 0 0 20px var(--phosphor-glow); letter-spacing: 2px; text-decoration: none; }
+  .nav { display: flex; gap: 1.5rem; margin-top: 0.5rem; font-size: 13px; }
+  .nav a { color: var(--phosphor-dim); text-decoration: none; }
+  .nav a:hover { color: var(--phosphor-bright); text-shadow: 0 0 8px var(--phosphor-glow); }
+  .nav a::before { content: '> '; color: var(--amber-dim); }
+
+  .page-title {
+    font-family: 'Special Elite', monospace;
+    font-size: 1.8rem;
+    color: var(--phosphor-bright);
+    text-shadow: 0 0 20px var(--phosphor-glow);
+    margin-bottom: 1.5rem;
+  }
+
+  .about-content { line-height: 1.85; }
+  .about-content p { margin-bottom: 1.3rem; }
+  .about-content a { color: var(--amber); text-decoration: underline; text-decoration-color: var(--amber-dim); text-underline-offset: 3px; }
+  .about-content a:hover { color: var(--phosphor-bright); }
+
+  .prompt-block {
+    background: var(--bg-raised);
+    border: 1px solid var(--border);
+    padding: 1rem 1.2rem;
+    margin: 1.5rem 0;
+    font-size: 13px;
+    color: var(--text-dim);
+  }
+  .prompt-block .prompt-symbol { color: var(--amber); font-weight: 600; }
+
+  .footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--border); font-size: 11px; color: var(--text-dim); opacity: 0.6; text-align: center; }
+  @media (max-width: 600px) { .shell { padding: 1.2rem 1rem 4rem; } .page-title { font-size: 1.4rem; } }
+</style>
+</head>
+<body>
+
+<div class="shell">
+
+  <header class="header">
+    <a href="index.html" class="site-title">~/blog</a>
+    <nav class="nav">
+      <a href="index.html">home</a>
+      <a href="about.html">about</a>
+    </nav>
+  </header>
+
+  <h1 class="page-title">about</h1>
+
+  <div class="about-content">
+    <p>This is a personal blog. A quiet corner of the internet that belongs to me.</p>
+
+    <p>No analytics. No comments section. No newsletter signup. No cookies. Just writing.</p>
+
+    <p>I built it with plain HTML because I wanted something I could understand completely, top to bottom. Something that would outlast every platform, every framework, every trend.</p>
+
+    <div class="prompt-block">
+      <span class="prompt-symbol">$</span> echo "replace this page with your own story"
+    </div>
+
+    <p>If you want to reach me, [put your contact info here].</p>
+  </div>
+
+  <footer class="footer">
+    powered by stubbornness and static html · no tracking · no cookies · no AI
+  </footer>
+
+</div>
+
+</body>
+</html>
